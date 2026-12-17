@@ -1,10 +1,6 @@
 name: Hello Flow
-
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: '7,22,37,52 * * * *'
-
+  push:
 jobs:
   first-job:
     runs-on: ubuntu-latest
@@ -14,4 +10,5 @@ jobs:
 
       - name: Diga valeu
         run: echo "Valeu - bye!"
+
         
