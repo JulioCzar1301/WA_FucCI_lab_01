@@ -3,7 +3,7 @@ name: Hello Flow
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '7,22,37,52 * * * *'
 
 jobs:
   first-job:
